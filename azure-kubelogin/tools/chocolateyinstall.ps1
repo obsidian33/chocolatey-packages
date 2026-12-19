@@ -2,8 +2,8 @@
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
 # DO NOT CHANGE THESE MANUALLY. Use update.ps1
-$url64      = 'https://github.com/Azure/kubelogin/releases/download/v0.2.22/kubelogin-win-amd64.zip'
-$checksum64 = '62839abfdaddc35dc460bfe1d40f2c569c168b7aa090e2c831776e84f95402b9'
+$url64      = 'https://github.com/Azure/kubelogin/releases/download/v0.2.23/kubelogin-win-amd64.zip'
+$checksum64 = '5a2e51d41e0ea8107c959d35d42ff2ac9cdb22b0586faddee34186bac2ee6342'
 
 $packageArgs = @{
   PackageName    = $env:ChocolateyPackageName
